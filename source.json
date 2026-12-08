@@ -8,6 +8,33 @@
  "tintColor": "E60012",
  "apps": [
   {
+   "name": "IBRA IPHONE",
+   "bundleIdentifier": "com.ibraprogram.iphone",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطب",
+   "localizedDescription": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-iphone/main/icon.png",
+   "tintColor": "E60012",
+   "screenshotURLs": [],
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.0.2",
+     "buildVersion": "2",
+     "date": "2026-12-08",
+     "localizedDescription": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
+     "downloadURL": "https://github.com/ibrata2/ibra-iphone/releases/download/v1.0.2/IBRA-IPHONE-v1.0.2.ipa",
+     "size": 4102027,
+     "minOSVersion": "15.0"
+    }
+   ],
+   "version": "1.0.2",
+   "versionDate": "2026-12-08",
+   "downloadURL": "https://github.com/ibrata2/ibra-iphone/releases/download/v1.0.2/IBRA-IPHONE-v1.0.2.ipa",
+   "size": 4102027,
+   "appPermissions": {}
+  },
+  {
    "name": "Ibra MC",
    "bundleIdentifier": "com.ibrata2.ibmc",
    "developerName": "IBRA PROGRAM",

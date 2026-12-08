@@ -2,8 +2,52 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-08T18:33:18+00:00",
+ "generatedAt": "2026-12-08T18:34:37+00:00",
  "apps": [
+  {
+   "repo": "ibra-iphone",
+   "kind": "ios",
+   "name": "IBRA IPHONE",
+   "description": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع،…",
+   "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
+   "category": "",
+   "homepage": "",
+   "pushedAt": "2026-12-08T18:33:59Z",
+   "version": "v1.0.2",
+   "releaseName": "IBRA IPHONE v1.0.2",
+   "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
+   "releasedAt": "2026-12-08T18:34:00Z",
+   "platforms": [
+    "ios"
+   ],
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-iphone/main/icon.png",
+   "screenshots": [],
+   "self": true,
+   "_meta": {
+    "v": 1,
+    "treeIcon": "https://raw.githubusercontent.com/ibrata2/ibra-iphone/main/icon.png",
+    "shots": [],
+    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
+    "override": {},
+    "raw": "https://raw.githubusercontent.com/ibrata2/ibra-iphone/main/"
+   },
+   "ipas": [
+    {
+     "name": "IBRA-IPHONE-v1.0.2.ipa",
+     "url": "https://github.com/ibrata2/ibra-iphone/releases/download/v1.0.2/IBRA-IPHONE-v1.0.2.ipa",
+     "size": 4102027,
+     "id": 851753918
+    }
+   ],
+   "size": 4102027,
+   "bundleId": "com.ibraprogram.iphone",
+   "versionName": "1.0.2",
+   "build": "2",
+   "minOS": "15.0",
+   "label": "IBRA IPHONE",
+   "_ipaIcon": "icons/ibra-iphone.png",
+   "_ipaId": 851753918
+  },
   {
    "repo": "ibra-mc",
    "kind": "ios",
@@ -679,7 +723,7 @@
    "about": "تطبيق ويندوز يفتح المواقع والتطبيقات المحجوبة (مثل تليكرام).\n\nالمميزات\n• ثلاث طرق اتصال\n• WARP مجاني: سيرفر Cloudflare المجاني، يتسجل تلقائياً بدون حساب\n• كسر الحجب بدون سيرفر: تقطيع TLS + DNS مشفّر ضد الحجب المعتمد على اسم الموقع\n• وضعين: بروكسي النظام (بدون صلاحيات) أو كل الجهاز (TUN، يحتاج مسؤول) — يشمل تليكرام وكل البرامج\n• توجيه ذكي: المواقع العراقية تروح مباشرة والباقي عبر السيرفر\n• حظر الإعلانات، DNS مشفّر (Cloudflare / Google / Quad9 / AdGuard)\n• فحص سرعة حقيقي لكل السيرفرات، ترتيب، اختيار الأسرع، حذف المعطلة\n• عرض IP والدولة بعد الاتصال، سرعة التنزيل والرفع، مؤقت\n• أيقونة بجانب الساعة، تشغيل مع الويندوز، اتصال تلقائي\n• عربي / English، ثيمات: ذهبي، أحمر، فاتح، حسب النظام\n• تحديث تلقائي من داخل التطبيق\n• روابط MTProto (tg://proxy) تنفتح مباشرة داخل تليكرام",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T02:05:23Z",
+   "pushedAt": "2026-12-08T18:33:44Z",
    "version": "v1.0.9",
    "releaseName": "IBRA VPN 1.0.9",
    "releaseNotes": "",
