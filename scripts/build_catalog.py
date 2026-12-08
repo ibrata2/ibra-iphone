@@ -507,6 +507,11 @@ def main():
                     with open(os.path.join(out_dir, fn), "wb") as f:
                         f.write(icon)
                     entry["_ipaIcon"] = fn
+            # the release number is what changes on every update; the number inside the app is often left at 1.0
+            tagv = re.sub(r"^[vV]", "", entry["version"] or "")
+            if re.match(r"^\d+(\.\d+)+", tagv):
+                entry["appVersion"] = entry.get("versionName", "")
+                entry["versionName"] = re.match(r"^\d+(\.\d+)+", tagv).group(0)
             entry["_ipaId"] = primary["id"]
             if entry.get("label") and not re.fullmatch(r"(?i)runner|app|\$\(.*\)", entry["label"]):
                 entry["name"] = entry["label"]
