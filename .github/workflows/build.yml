@@ -1,0 +1,62 @@
+name: Build IBRA IPHONE
+
+on:
+  push:
+    branches: [ main ]
+    paths-ignore: [ "README.md", "scripts/**", ".github/workflows/catalog.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Build (unsigned — sign it on the phone with your signing app)
+        run: |
+          VER="1.0.${{ github.run_number }}"
+          echo "VER=$VER" >> "$GITHUB_ENV"
+          xcodebuild -project IBRAiPhone.xcodeproj -scheme IBRAiPhone -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            MARKETING_VERSION="$VER" CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            build | tail -40
+          APP=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -1)
+          test -n "$APP"
+          mkdir -p out/Payload
+          cp -R "$APP" out/Payload/
+          (cd out && zip -qry "IBRA-IPHONE-v${VER}.ipa" Payload && rm -rf Payload)
+          ls -la out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IBRA-IPHONE-v${{ env.VER }}
+          path: out/*.ipa
+
+      - name: Publish GitHub release
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VER }}
+          target_commitish: ${{ github.sha }}
+          name: IBRA IPHONE v${{ env.VER }}
+          make_latest: true
+          files: out/*.ipa
+          body: |
+            IBRA IPHONE v${{ env.VER }}
+            متجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.
+            وقّع الملف بتطبيق التوقيع مالتك وثبّته.
+            برمجة وتطوير ابراهيم الخزرجي
