@@ -2,7 +2,7 @@
  "schema": 1,
  "owner": "ibrata2",
  "site": "https://ibraprogram.netlify.app/",
- "generatedAt": "2026-12-08T18:34:37+00:00",
+ "generatedAt": "2026-12-09T04:07:28+00:00",
  "apps": [
   {
    "repo": "ibra-iphone",
@@ -12,7 +12,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للآيفون — كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تحميل بضغطة وتوقيع بتطبيق التوقيع، وتنبيه من تنزل نسخة جديدة.\n\n• كل ساعة يفحص تطبيقاتي؛ أي نسخة آيفون جديدة تظهر لحالها، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الآيفون»).\n• مصدر لتطبيقات التوقيع (ESign، Feather، Scarlet، SideStore): https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/source.json\n• تخصيص اختياري لأي تطبيق بملف ibra-iphone.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T18:33:59Z",
+   "pushedAt": "2026-12-08T18:35:06Z",
    "version": "v1.0.2",
    "releaseName": "IBRA IPHONE v1.0.2",
    "releaseNotes": "IBRA IPHONE v1.0.2\nمتجر تطبيقات IBRA PROGRAM للآيفون — كل التطبيقات بمكان واحد، تحميل وتوقيع بتطبيق التوقيع، وتنبيه بالتحديثات.\nوقّع الملف بتطبيق التوقيع مالتك وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -46,6 +46,7 @@
    "minOS": "15.0",
    "label": "IBRA IPHONE",
    "_ipaIcon": "icons/ibra-iphone.png",
+   "appVersion": "1.0.2",
    "_ipaId": 851753918
   },
   {
@@ -56,17 +57,17 @@
    "about": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T18:30:37Z",
-   "version": "v2.0.61",
-   "releaseName": "Ibra MC — Ibrahim Multimedia Converter 2.0.61",
-   "releaseNotes": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.61.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
-   "releasedAt": "2026-12-08T18:30:38Z",
+   "pushedAt": "2026-12-08T19:47:22Z",
+   "version": "v2.0.63",
+   "releaseName": "Ibra MC — Ibrahim Multimedia Converter 2.0.63",
+   "releaseNotes": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.63.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
+   "releasedAt": "2026-12-08T19:47:22Z",
    "platforms": [
     "android",
     "ios",
     "windows"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/icon.png",
    "screenshots": [
     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-bleep.png",
@@ -94,26 +95,28 @@
     "about": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
     "override": {
      "name": "Ibra MC",
-     "description": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل"
+     "description": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
+     "icon": "icon.png"
     },
     "raw": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/"
    },
    "ipas": [
     {
      "name": "IBMC-iOS-unsigned.ipa",
-     "url": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.61/IBMC-iOS-unsigned.ipa",
-     "size": 64836667,
-     "id": 851741281
+     "url": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.63/IBMC-iOS-unsigned.ipa",
+     "size": 64388408,
+     "id": 852025288
     }
    ],
-   "size": 64836667,
+   "size": 64388408,
    "bundleId": "com.ibrata2.ibmc",
-   "versionName": "2.0.61",
-   "build": "61",
+   "versionName": "2.0.63",
+   "build": "63",
    "minOS": "17.0",
    "label": "Ibra MC",
    "_ipaIcon": "icons/ibra-mc.png",
-   "_ipaId": 851741281
+   "appVersion": "2.0.63",
+   "_ipaId": 852025288
   },
   {
    "repo": "ibdm-pro",
@@ -134,7 +137,7 @@
     "mac",
     "windows"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibdm-pro.png?v=847224175",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibdm-pro.png?v=850248078",
    "screenshots": [],
    "self": false,
    "_meta": {
@@ -160,6 +163,7 @@
    "minOS": "17.0",
    "label": "IBRA DM",
    "_ipaIcon": "icons/ibdm-pro.png",
+   "appVersion": "1.0.117",
    "_ipaId": 850248087
   },
   {
@@ -180,7 +184,7 @@
     "ios",
     "windows"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-attendance/main/app/icon.png",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-attendance.png?v=850004808",
    "screenshots": [],
    "self": false,
    "_meta": {
@@ -207,11 +211,12 @@
    ],
    "size": 878157,
    "bundleId": "com.ibraprogram.attendance.manager",
-   "versionName": "1.1.0",
+   "versionName": "1.4.2",
    "build": "7",
    "minOS": "14.0",
    "label": "مدير بصمة IBRA",
    "_ipaIcon": "icons/ibra-attendance.png",
+   "appVersion": "1.1.0",
    "_ipaId": 850004812
   },
   {
@@ -231,7 +236,7 @@
     "android",
     "ios"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-apk-share.png?v=849564032",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-apk-share.png?v=849782718",
    "screenshots": [
     "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
    ],
@@ -261,6 +266,7 @@
    "minOS": "15.0",
    "label": "Ibra APK Share",
    "_ipaIcon": "icons/ibra-apk-share.png",
+   "appVersion": "1.2.0",
    "_ipaId": 849786115
   },
   {
@@ -306,11 +312,12 @@
    ],
    "size": 12333735,
    "bundleId": "com.ibraprogram.jamii",
-   "versionName": "1.0",
+   "versionName": "1.3.2",
    "build": "1",
    "minOS": "16.0",
    "label": "ابرا جامعي",
    "_ipaIcon": "icons/ibra-jamii.png",
+   "appVersion": "1.0",
    "_ipaId": 840066344
   },
   {
@@ -361,6 +368,7 @@
    "minOS": "13.0",
    "label": "IBRA TANK",
    "_ipaIcon": "icons/ibra-tank.png",
+   "appVersion": "1.18.1",
    "_ipaId": 835856052
   },
   {
@@ -407,6 +415,7 @@
    "minOS": "17.0",
    "label": "IBRA STUDIO",
    "_ipaIcon": "icons/IBRA-STUDIO.png",
+   "appVersion": "1.0.9",
    "_ipaId": 835855258
   },
   {
@@ -452,11 +461,12 @@
    ],
    "size": 5304208,
    "bundleId": "com.ibraprogram.fawateh",
-   "versionName": "1.0",
+   "versionName": "1.7.2",
    "build": "1",
    "minOS": "15.0",
    "label": "فواتح ومناسبات",
    "_ipaIcon": "icons/ibra-fawateh.png",
+   "appVersion": "1.0",
    "_ipaId": 835848612
   },
   {
@@ -507,6 +517,7 @@
    "minOS": "13.0",
    "label": "IBRA RESCUE",
    "_ipaIcon": "icons/ibra-rescue.png",
+   "appVersion": "1.7.1",
    "_ipaId": 835845736
   },
   {
@@ -566,11 +577,12 @@
    ],
    "size": 45533514,
    "bundleId": "com.ibraprogram.ibrazombie",
-   "versionName": "1.0",
+   "versionName": "1.13.1",
    "build": "1",
    "minOS": "13.0",
    "label": "IBRA ZOMBIE",
    "_ipaIcon": "icons/ibra-zombie.png",
+   "appVersion": "1.0",
    "_ipaId": 835848326
   },
   {
@@ -617,6 +629,7 @@
    "minOS": "13.0",
    "label": "IBRA DRIVE",
    "_ipaIcon": "icons/ibra-drive.png",
+   "appVersion": "2.8.1",
    "_ipaId": 835837207
   },
   {
@@ -663,6 +676,7 @@
    "minOS": "15.0",
    "label": "رموز الأسماء",
    "_ipaIcon": "icons/ibra-sigils.png",
+   "appVersion": "1.2.0",
    "_ipaId": 832032013
   },
   {
@@ -713,6 +727,7 @@
    "minOS": "15.0",
    "label": "IBRATV آيفون",
    "_ipaIcon": "icons/Ibratv.png",
+   "appVersion": "2.7.9",
    "_ipaId": 796524944
   },
   {
@@ -759,6 +774,7 @@
    "minOS": "16.0",
    "label": "IBRA VPN",
    "_ipaIcon": "icons/IBRA-VPN.png",
+   "appVersion": "1.0.9",
    "_ipaId": 788231886
   },
   {
@@ -804,6 +820,7 @@
    "minOS": "15.0",
    "label": "IBRA CASTLE",
    "_ipaIcon": "icons/ibra-castle-ar.png",
+   "appVersion": "1.1",
    "_ipaId": 782276271
   },
   {
@@ -865,6 +882,7 @@
    "minOS": "15.0",
    "label": "مواعيد المركز IBRA",
    "_ipaIcon": "icons/ibra-booking.png",
+   "appVersion": "1.1.8",
    "_ipaId": 775272810
   },
   {
@@ -921,7 +939,7 @@
    "about": "متجر برامج IBRA PROGRAM للويندوز — يجمع كل برامجي بمكان واحد: الاسم، الأيقونة، صور البرنامج، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة. والبرنامج يحدّث نفسه.\n\n• كل ساعة يفحص مستودعاتي؛ أي إصدار فيه ملف ويندوز (‎.exe / .msi / .zip) يظهر لحاله، وتتحكم بالظاهر من لوحة الموقع (قسم «متجر الويندوز»).\n• تخصيص اختياري لأي برنامج بملف ibra-windows.json بجذر مستودعه (name, description, about, icon, screenshots, category, hidden, regName).",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T17:20:10Z",
+   "pushedAt": "2026-12-08T21:26:17Z",
    "version": "v1.0.7",
    "releaseName": "IBRA PROGRAM v1.0.7",
    "releaseNotes": "IBRA PROGRAM v1.0.7\nمتجر برامج IBRA PROGRAM للويندوز — كل البرامج بمكان واحد، تثبيت وتحديث تلقائي.\nحمّل IBRA-PROGRAM-Setup-1.0.7.exe وثبّته.\nبرمجة وتطوير ابراهيم الخزرجي",
@@ -985,7 +1003,7 @@
    "platforms": [
     "android"
    ],
-   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tube.png?v=849443925",
+   "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-tube.png?v=850632893",
    "screenshots": [],
    "self": false,
    "_meta": {
@@ -1005,7 +1023,7 @@
    "about": "متجر تطبيقات IBRA PROGRAM للأندرويد — يجمع كل تطبيقاتي بمكان واحد: الاسم، الأيقونة، صور التطبيق، الشرح، تثبيت بضغطة، وتحديث تلقائي من تنزل نسخة جديدة.\n\nشلون يشتغل\n• كل ساعة يفحص كل تطبيقاتي. أي تطبيق تنزل له نسخة أندرويد جديدة يظهر بالمتجر لحاله، والبرامج اللي نسخها للحاسبة أو الآيفون تظهر بقسم «برامج الحاسبة والآيفون».\n• الاسم والأيقونة والإصدار تنقرى من ملف التطبيق نفسه، ومعاها الشرح وصور التطبيق.\n• من تنزل نسخة جديدة، التطبيق يعرض «تحديث» ويحدّث تلقائياً بالخلفية.\n\nتخصيص أي تطبيق (اختياري)\nضع ملف ibra-android.json بجذر مستودع التطبيق:",
    "category": "",
    "homepage": "",
-   "pushedAt": "2026-12-08T09:41:14Z",
+   "pushedAt": "2026-12-08T19:37:08Z",
    "version": "v1.0.5",
    "releaseName": "IBRA ANDROID v1.0.5",
    "releaseNotes": "IBRA ANDROID v1.0.5\nمتجر تطبيقات IBRA PROGRAM — كل التطبيقات بمكان واحد، تثبيت وتحديث تلقائي.\nنسخة واحدة (Universal) تشتغل على كل أجهزة الأندرويد: موبايل، تابلت، تلفزيون، شاشة سيارة.\nبرمجة وتطوير ابراهيم الخزرجي",

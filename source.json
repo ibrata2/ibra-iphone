@@ -40,7 +40,7 @@
    "developerName": "IBRA PROGRAM",
    "subtitle": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
    "localizedDescription": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/icon.png",
    "tintColor": "E60012",
    "screenshotURLs": [
     "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
@@ -55,19 +55,19 @@
    "category": "utilities",
    "versions": [
     {
-     "version": "2.0.61",
-     "buildVersion": "61",
+     "version": "2.0.63",
+     "buildVersion": "63",
      "date": "2026-12-08",
-     "localizedDescription": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.61.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
-     "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.61/IBMC-iOS-unsigned.ipa",
-     "size": 64836667,
+     "localizedDescription": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.63.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa",
+     "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.63/IBMC-iOS-unsigned.ipa",
+     "size": 64388408,
      "minOSVersion": "17.0"
     }
    ],
-   "version": "2.0.61",
+   "version": "2.0.63",
    "versionDate": "2026-12-08",
-   "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.61/IBMC-iOS-unsigned.ipa",
-   "size": 64836667,
+   "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.63/IBMC-iOS-unsigned.ipa",
+   "size": 64388408,
    "appPermissions": {}
   },
   {
@@ -76,7 +76,7 @@
    "developerName": "IBRA PROGRAM",
    "subtitle": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.",
    "localizedDescription": "مدير تحميل لـ Windows يحمّل كل أنواع الملفات: برامج، ملفات مضغوطة، مستندات، صور، صوت وفيديو — بسرعة على عدة اتصالات.\n\nبرمجة و تطوير ابراهيم الخزرجي\n\nالتحميل\nآخر إصدار: IBRA-Download-Manager-Setup.exe\n(إذا طلع تحذير Windows: More info ← Run anyway)\n\nالمميزات\n• يحمّل أي ملف: برامج (exe، msi، apk)، ملفات مضغوطة (zip، rar، 7z)، مستندات (pdf، docx…)، صور، صوت، فيديو، ISO — من أي رابط.\n• التقاط التحميلات من أي موقع: إضافة للمتصفح (Chrome / Edge) توقف تحميل المتصفح وترسل الملف للبرنامج.\n• نافذة «معلومات الملف» قبل التحميل: الاسم، الحجم، النوع، هل يدعم التحميل المجزأ، والمساحة المتوفرة — وتختار وين ينحفظ.\n• تحميل سريع بعدة اتصالات (حتى 32 اتصال لكل ملف) مع إيقاف واستئناف حتى بعد إطفاء الجهاز.\n• صوت فقط: MP3 أو M4A بالجودة الأصلية.\n• مجلد خاص للبرنامج التنزيلات\\IBRA Download Manager وبداخله مجلد لكل نوع: Video، Audio، Compressed، Programs، Documents، Images، Torrent، Other — وتقدر تغيّر الأنواع والمجلدات.\n• تتحكم بالملفات التي يلتقطها: قائمة الامتدادات، الحد الأدنى للحجم، ومواقع يتركها للمتصفح.\n• زر «تحميل هذا الفيديو» يظهر فوق أي فيديو بالصفحة، وقائمة زر يمين «تحميل بواسطة IBRA Download Manager».\n• حد أقصى للسرعة، عدد التحميلات بنفس الوقت، تشغيل مع Windows، إشعار عند الاكتمال.\n\nالبناء\nكل دفع (push) لـ main يشغّل اختبارات المحرك الحقيقية ثم يبني البرنامج والمثبّت وينشر إصدار جديد تلقائياً.\n• src/IbdmPro.Core — محرك التحميل (يُختبر على Linux بـ tests/run.sh)\n• src/IbdmPro.App — واجهة Windows (WPF، عربي من اليمين لليسار)\n• extension — إضافة المتصفح\n• installer — مثبّت Inno Setup بالعربي",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibdm-pro.png?v=847224175",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibdm-pro.png?v=850248078",
    "tintColor": "E60012",
    "screenshotURLs": [],
    "category": "utilities",
@@ -103,13 +103,13 @@
    "developerName": "IBRA PROGRAM",
    "subtitle": "برنامج حضور وانصراف الموظفين ببصمة الوجه، للمحلات والشركات اللي عندها فرع واحد أو أكثر.",
    "localizedDescription": "برنامج حضور وانصراف الموظفين ببصمة الوجه، للمحلات والشركات اللي عندها فرع واحد أو أكثر.\n\nفكرة البرنامج\nالموظف يكتب الكود مالته على الحاسبة، والبرنامج يفتح الكاميرا ويتأكد من وجهه قبل ما يسجل الحضور أو الانصراف. البرنامج يحسب التأخير والغياب والانصراف المبكر، ويطلع الراتب الصافي لكل موظف آخر الشهر.\n\nالأجزاء\n• برنامج الحاسبة (ويندوز): البصمة، والموظفين، والورديات، والخصومات، والتقارير، وتصدير Excel. يشتغل حتى بدون إنترنت ويرفع التسجيلات من يرجع النت.\n• تطبيق المدير (ايفون): يعرض السجل المباشر مع صور الوجوه والفرع والوقت، ولوحة اليوم، والرواتب، ويطلع إشعار بكل بصمة.\n\nالفائدة\nينهي التلاعب بالبصمة (البصمة عن غيرك أو بصورة)، ويوفر على صاحب المحل حساب الرواتب والخصومات يدوياً، ويخليه يتابع كل فروعه من الموبايل.",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-attendance/main/app/icon.png",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-attendance.png?v=850004808",
    "tintColor": "E60012",
    "screenshotURLs": [],
    "category": "utilities",
    "versions": [
     {
-     "version": "1.1.0",
+     "version": "1.4.2",
      "buildVersion": "7",
      "date": "2026-12-08",
      "localizedDescription": "بصمة IBRA — حضور وانصراف الموظفين ببصمة الوجه\n• IBRA-Attendance-v*.zip برنامج الحاسبة (ويندوز) مع ملف الترحيب وتعليمات التنصيب — للمستخدمين\n• IBRA-Attendance-Setup-*.exe ملف التنصيب نفسه (يستخدمه التحديث الداخلي)\n• IBRA-Attendance-Manager.ipa تطبيق المدير للايفون (يتوقع على الجهاز)\n• IBRA-Attendance-Staff.apk تطبيق الموظفين للأندرويد — IBRA-Attendance-Staff.ipa للايفون — أو رابط الويب بدون تنصيب\n• جديد 1.4.2: رمز رابط التطبيق يطلع فوراً (حتى قبل تحديث SQL) + أزرار نسخ SQL وفتح Supabase مباشرة بقسم تطبيق الموظفين\n• جديد 1.4.1: رمز تطبيق الموظفين بالواجهة الرئيسية جنب الساعة (اضغط عليه يتكبر) — ورمز تسجيل الدخول بالإعدادات\n• جديد 1.4.0: تطبيق الموظفين (دخول بمسح رمز + كود الموظف): دردشة الفرع كتابة وصوت وصور، حضور اليوم، بصماتي وخصوماتي\n• إرسال صور بالدردشة من الحاسبة (زر الصورة أو لصق)\n• منع موظف من التطبيق أو إخراجه من كل الأجهزة (للي ترك العمل)\n• حماية أقوى للسحابة: كل فرع يشوف بياناته بس (تحديث SQL من الإعدادات)\n• تفعيل المايكروفون بضغطة إذا كان الويندوز مانعه (أو فتح صفحة الإعدادات مباشرة مع الشرح)\n• واجهة البصمة الجديدة: صور حضور اليوم (حاضر/غائب) + دردشة بين الحاسبات المربوطة (كتابة وصوت بالضغط والتحدث، تشغيل تلقائي، تنمسح بعد 3 أيام)\n• ملف تحميل ZIP بيه ترحيب ومعلومات المطور وتعليمات التنصيب ورابط طلب التطبيقات\n• تثبيت التحديث بدون كلمة مرور الأدمن\n• 4 تسجيلات صوتية جاهزة للتنبيهات + اختيار صوت مختلف لكل نوع إشعار\n• اختيار صوت التنبيه من ملفات الحاسبة (للتنبيه الكبير والإشعار الصغير) مع مستوى الصوت\n• تذكير الحضور يتكرر كل 10 دقائق خلال وقت السماح لين يبصم الموظف\n• تذكير الحضور يطلع ببداية الدوام بالضبط (تنبيه كبير) + إشعارات صغيرة جنب الساعة مضمونة الظهور\n• إصلاح حفظ ملف Excel بالويندوز\n• استرجاع النسخة الاحتياطية يرجّع كل شي: الإعدادات وربط السحابة واسم الفرع والحاسبة\n• انصراف تلقائي إذا نسي الموظف البصمة (حتى لو انطفت الحاسبة) + إشعار للمدير بالايفون\n• تحديث داخلي: من قسم \"حول\" يفحص ويحمّل ويثبّت الإصدار الجديد بموافقة المستخدم\n• بصمة وجه دقيقة: 3 لقطات متتالية + رفض الوجه إذا كان أقرب لموظف ثاني\n• زر تجربة البصمة للأدمن مع نسبة التطابق\n• تذكير الحضور: إشعار ببداية الدوام وتنبيه كبير بعد وقت السماح",
@@ -118,7 +118,7 @@
      "minOSVersion": "14.0"
     }
    ],
-   "version": "1.1.0",
+   "version": "1.4.2",
    "versionDate": "2026-12-08",
    "downloadURL": "https://github.com/ibrata2/ibra-attendance/releases/download/v1.4.2/IBRA-Attendance-Manager.ipa",
    "size": 878157,
@@ -130,13 +130,13 @@
    "developerName": "IBRA PROGRAM",
    "subtitle": "برنامج حضور وانصراف الموظفين ببصمة الوجه، للمحلات والشركات اللي عندها فرع واحد أو أكثر.",
    "localizedDescription": "برنامج حضور وانصراف الموظفين ببصمة الوجه، للمحلات والشركات اللي عندها فرع واحد أو أكثر.\n\nفكرة البرنامج\nالموظف يكتب الكود مالته على الحاسبة، والبرنامج يفتح الكاميرا ويتأكد من وجهه قبل ما يسجل الحضور أو الانصراف. البرنامج يحسب التأخير والغياب والانصراف المبكر، ويطلع الراتب الصافي لكل موظف آخر الشهر.\n\nالأجزاء\n• برنامج الحاسبة (ويندوز): البصمة، والموظفين، والورديات، والخصومات، والتقارير، وتصدير Excel. يشتغل حتى بدون إنترنت ويرفع التسجيلات من يرجع النت.\n• تطبيق المدير (ايفون): يعرض السجل المباشر مع صور الوجوه والفرع والوقت، ولوحة اليوم، والرواتب، ويطلع إشعار بكل بصمة.\n\nالفائدة\nينهي التلاعب بالبصمة (البصمة عن غيرك أو بصورة)، ويوفر على صاحب المحل حساب الرواتب والخصومات يدوياً، ويخليه يتابع كل فروعه من الموبايل.",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-attendance/main/app/icon.png",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-attendance.png?v=850004808",
    "tintColor": "E60012",
    "screenshotURLs": [],
    "category": "utilities",
    "versions": [
     {
-     "version": "1.1.0",
+     "version": "1.4.2",
      "buildVersion": "7",
      "date": "2026-12-08",
      "localizedDescription": "بصمة IBRA — حضور وانصراف الموظفين ببصمة الوجه\n• IBRA-Attendance-v*.zip برنامج الحاسبة (ويندوز) مع ملف الترحيب وتعليمات التنصيب — للمستخدمين\n• IBRA-Attendance-Setup-*.exe ملف التنصيب نفسه (يستخدمه التحديث الداخلي)\n• IBRA-Attendance-Manager.ipa تطبيق المدير للايفون (يتوقع على الجهاز)\n• IBRA-Attendance-Staff.apk تطبيق الموظفين للأندرويد — IBRA-Attendance-Staff.ipa للايفون — أو رابط الويب بدون تنصيب\n• جديد 1.4.2: رمز رابط التطبيق يطلع فوراً (حتى قبل تحديث SQL) + أزرار نسخ SQL وفتح Supabase مباشرة بقسم تطبيق الموظفين\n• جديد 1.4.1: رمز تطبيق الموظفين بالواجهة الرئيسية جنب الساعة (اضغط عليه يتكبر) — ورمز تسجيل الدخول بالإعدادات\n• جديد 1.4.0: تطبيق الموظفين (دخول بمسح رمز + كود الموظف): دردشة الفرع كتابة وصوت وصور، حضور اليوم، بصماتي وخصوماتي\n• إرسال صور بالدردشة من الحاسبة (زر الصورة أو لصق)\n• منع موظف من التطبيق أو إخراجه من كل الأجهزة (للي ترك العمل)\n• حماية أقوى للسحابة: كل فرع يشوف بياناته بس (تحديث SQL من الإعدادات)\n• تفعيل المايكروفون بضغطة إذا كان الويندوز مانعه (أو فتح صفحة الإعدادات مباشرة مع الشرح)\n• واجهة البصمة الجديدة: صور حضور اليوم (حاضر/غائب) + دردشة بين الحاسبات المربوطة (كتابة وصوت بالضغط والتحدث، تشغيل تلقائي، تنمسح بعد 3 أيام)\n• ملف تحميل ZIP بيه ترحيب ومعلومات المطور وتعليمات التنصيب ورابط طلب التطبيقات\n• تثبيت التحديث بدون كلمة مرور الأدمن\n• 4 تسجيلات صوتية جاهزة للتنبيهات + اختيار صوت مختلف لكل نوع إشعار\n• اختيار صوت التنبيه من ملفات الحاسبة (للتنبيه الكبير والإشعار الصغير) مع مستوى الصوت\n• تذكير الحضور يتكرر كل 10 دقائق خلال وقت السماح لين يبصم الموظف\n• تذكير الحضور يطلع ببداية الدوام بالضبط (تنبيه كبير) + إشعارات صغيرة جنب الساعة مضمونة الظهور\n• إصلاح حفظ ملف Excel بالويندوز\n• استرجاع النسخة الاحتياطية يرجّع كل شي: الإعدادات وربط السحابة واسم الفرع والحاسبة\n• انصراف تلقائي إذا نسي الموظف البصمة (حتى لو انطفت الحاسبة) + إشعار للمدير بالايفون\n• تحديث داخلي: من قسم \"حول\" يفحص ويحمّل ويثبّت الإصدار الجديد بموافقة المستخدم\n• بصمة وجه دقيقة: 3 لقطات متتالية + رفض الوجه إذا كان أقرب لموظف ثاني\n• زر تجربة البصمة للأدمن مع نسبة التطابق\n• تذكير الحضور: إشعار ببداية الدوام وتنبيه كبير بعد وقت السماح",
@@ -145,7 +145,7 @@
      "minOSVersion": "14.0"
     }
    ],
-   "version": "1.1.0",
+   "version": "1.4.2",
    "versionDate": "2026-12-08",
    "downloadURL": "https://github.com/ibrata2/ibra-attendance/releases/download/v1.4.2/IBRA-Attendance-Staff.ipa",
    "size": 802733,
@@ -157,7 +157,7 @@
    "developerName": "IBRA PROGRAM",
    "subtitle": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.",
    "localizedDescription": "تطبيق أندرويد لمشاركة وحفظ التطبيقات المثبتة على جهازك كملفات APK.\n\nالمميزات\n• عرض كل التطبيقات المثبتة مع الأيقونة والإصدار والحجم\n• خيار إظهار تطبيقات النظام\n• إرسال APK عبر البلوتوث مباشرة (تطبيق واحد أو عدة تطبيقات)\n• حفظ APK في Download/Ibra APK Share\n• مشاركة عبر أي تطبيق آخر\n• دعم التطبيقات المقسّمة (Split APKs) بحفظها كملف .apks\n• وضع ZIP للأجهزة التي ترفض استقبال APK بالبلوتوث\n• بحث وترتيب (الاسم / الحجم / الأحدث) وتحديد متعدد\n• يعمل على أندرويد 5.0 فما فوق — بدون إعلانات وبدون أي مكتبات خارجية",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-apk-share.png?v=849564032",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-apk-share.png?v=849782718",
    "tintColor": "E60012",
    "screenshotURLs": [
     "https://raw.githubusercontent.com/ibrata2/ibra-apk-share/main/art/icon-1024.png"
@@ -194,7 +194,7 @@
    "category": "utilities",
    "versions": [
     {
-     "version": "1.0",
+     "version": "1.3.2",
      "buildVersion": "1",
      "date": "2026-12-06",
      "localizedDescription": "ابرا جامعي — IBRA Jamii 1.3.2\nمساعد الطالب الجامعي: تحليل الملفات، التلخيص، الترجمة، الشرح، إعادة الصياغة، عمل التقارير والبحوث.\n\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
@@ -203,7 +203,7 @@
      "minOSVersion": "16.0"
     }
    ],
-   "version": "1.0",
+   "version": "1.3.2",
    "versionDate": "2026-12-06",
    "downloadURL": "https://github.com/ibrata2/ibra-jamii/releases/download/v1.3.2-build12/IBRA-Jamii-1.3.2.ipa",
    "size": 12333735,
@@ -279,7 +279,7 @@
    "category": "utilities",
    "versions": [
     {
-     "version": "1.0",
+     "version": "1.7.2",
      "buildVersion": "1",
      "date": "2026-12-05",
      "localizedDescription": "فواتح ومناسبات IBRA — دليل الفواتح والمناسبات، ودفتر الفضل.\n• 🪟 الحاسبة: الملف المضغوط Windows.zip (التنصيب + تعليمات)، أو portable يشتغل بدون تنصيب\n• 🤖 أندرويد: ملف APK\n• 🍎 آيفون: ملف IPA غير موقّع — وقّعه بشهادتك وثبّته\nبرمجة وتطوير ابراهيم الخزرجي — https://ibraprogram.netlify.app/",
@@ -288,7 +288,7 @@
      "minOSVersion": "15.0"
     }
    ],
-   "version": "1.0",
+   "version": "1.7.2",
    "versionDate": "2026-12-05",
    "downloadURL": "https://github.com/ibrata2/ibra-fawateh/releases/download/v1.7.2/IBRA-Fawateh-1.7.2-unsigned.ipa",
    "size": 5304208,
@@ -344,7 +344,7 @@
    "category": "utilities",
    "versions": [
     {
-     "version": "1.0",
+     "version": "1.13.1",
      "buildVersion": "1",
      "date": "2026-12-05",
      "localizedDescription": "صحيت لكيت الدنيا زومبي — النسخة 1.13.1\nللويندوز حمّل IBRA-ZOMBIE-v1.13.1.zip، فك الضغط، واقرأ ملف تعليمات التنصيب.\n\nv1.13.1: Windows download also ships as IBRA-ZOMBIE-v.zip with Arabic welcome/developer info and install instructions (app-request link); bare Setup exe kept for the in-game updater\n\nCo-Authored-By: Claude Opus 5.5\nClaude-Session: https://claude.ai/code/session_017vfXGoKWaJAdpeQUS4VhW1",
@@ -353,7 +353,7 @@
      "minOSVersion": "13.0"
     }
    ],
-   "version": "1.0",
+   "version": "1.13.1",
    "versionDate": "2026-12-05",
    "downloadURL": "https://github.com/ibrata2/ibra-zombie/releases/download/v1.13.1/IBRA-ZOMBIE-1.13.1.ipa",
    "size": 45533514,
