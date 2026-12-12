@@ -35,6 +35,62 @@
    "appPermissions": {}
   },
   {
+   "name": "IBRA STUDIO",
+   "bundleIdentifier": "com.ibrata2.ibrastudio",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "محرر فيديو مجاني بدون علامة مائية وبدون حساب وبدون إنترنت، ويضم أدوات IBMC كلها بنفس التطبيق.",
+   "localizedDescription": "محرر فيديو مجاني بدون علامة مائية وبدون حساب وبدون إنترنت، ويضم أدوات IBMC كلها بنفس التطبيق.\nويندوز · أندرويد · آيفون.\n\nشنو بيه\n\nالمحرر\n• تايم لاين بمسارات متعددة: فيديو، صور، نص، ملصقات، صوت، مؤثرات\n• قص، تقسيم، تكرار، تجميد لقطة، مغناطيس، تراجع وإعادة، اختصارات كيبورد\n• تحريك وتكبير وتدوير مباشر على المعاينة، وكي فريم للموضع والحجم والدوران والشفافية\n• نصوص بالعربي: خطوط، حدود، ظل، توهج، خلفية، وحركات دخول وخروج (منها آلة كاتبة)\n• 15 فلتر، تعديل ألوان كامل، أقنعة، قص الكادر، أنماط دمج\n• 15 انتقال و12 مؤثر (تشويش، اهتزاز، فيلم قديم، حبيبات، وميض...)\n• سرعة من 0.1x إلى 10x، مستوى صوت، دخول وخروج تدريجي، تسجيل تعليق صوتي\n• استيراد وتصدير ترجمة SRT\n• تصدير MP4 لحد 4K و60 فريم، وحفظ لقطة كصورة\n• المشاريع تنحفظ تلقائياً على الجهاز\n\nأدوات IBMC: تحويل وضغط الفيديو والصوت والصور، الكلام إلى نص، إزالة الخلفية، والباقي.",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/IBRA-STUDIO.png?v=835855257",
+   "tintColor": "E60012",
+   "screenshotURLs": [],
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.0.10",
+     "buildVersion": "10",
+     "date": "2026-12-12",
+     "localizedDescription": "IBRA STUDIO — محرر فيديو مجاني بدون علامة مائية، ويه أدوات IBMC كلها بنفس التطبيق.\nويندوز: IBRA-STUDIO-v1.0.10.zip (ملف التنصيب ويه الترحيب وتعليمات التنصيب) · أندرويد: IBRA-STUDIO-Android.apk · آيفون (بدون توقيع): IBRA-STUDIO-iOS-unsigned.ipa\nتريد تطبيق؟ اطلبه من https://ibraprogram.netlify.app/requests",
+     "downloadURL": "https://github.com/ibrata2/IBRA-STUDIO/releases/download/v1.0.10/IBRA-STUDIO-iOS-unsigned.ipa",
+     "size": 66055094,
+     "minOSVersion": "17.0"
+    }
+   ],
+   "version": "1.0.10",
+   "versionDate": "2026-12-12",
+   "downloadURL": "https://github.com/ibrata2/IBRA-STUDIO/releases/download/v1.0.10/IBRA-STUDIO-iOS-unsigned.ipa",
+   "size": 66055094,
+   "appPermissions": {}
+  },
+  {
+   "name": "ليزر IBRA",
+   "bundleIdentifier": "com.ibraprogram.lasertag",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم",
+   "localizedDescription": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=866724853",
+   "tintColor": "E60012",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
+   ],
+   "category": "games",
+   "versions": [
+    {
+     "version": "1.1",
+     "buildVersion": "2",
+     "date": "2026-12-11",
+     "localizedDescription": "ليزر IBRA — حرب الليزر بالواقع المعزز 🔫✨\n• IBRA-LASER-TAG-AR.apk — أندرويد (جهاز يدعم ARCore / خدمات Google Play للواقع المعزز)\n• IBRA-LASER-TAG-AR.ipa — آيفون iOS 15+ (غير موقّع — وقّعه بشهادتك)\n\nطريقة اللعب\n1. واحد يضغط إنشاء غرفة جديدة ← يطلع كود 4 أرقام، والبقية يكتبون الكود ← انضمام\n2. كل لاعب يثبت نفس المكان: يمسح العلامة المطبوعة (ملف print/IBRA_Marker_A4.pdf بحجم حقيقي 20 سم) أو تحديد يدوي لنفس النقطة على الأرض + السهم باتجاه الباب\n3. المضيف يضغط ابدأ الجولة — 3 دقائق، والفائز صاحب أكثر إقصاءات 🏆\n\nيحتاج إنترنت (واي فاي أو بيانات). برمجة وتطوير ابراهيم الخزرجي",
+     "downloadURL": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v1.1/IBRA-LASER-TAG-AR.ipa",
+     "size": 655601,
+     "minOSVersion": "15.0"
+    }
+   ],
+   "version": "1.1",
+   "versionDate": "2026-12-11",
+   "downloadURL": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v1.1/IBRA-LASER-TAG-AR.ipa",
+   "size": 655601,
+   "appPermissions": {}
+  },
+  {
    "name": "IBRA WORM",
    "bundleIdentifier": "com.ibraprogram.ibraworm",
    "developerName": "IBRA PROGRAM",
@@ -328,33 +384,6 @@
    "versionDate": "2026-12-06",
    "downloadURL": "https://github.com/ibrata2/ibra-jamii/releases/download/v1.3.2-build12/IBRA-Jamii-1.3.2.ipa",
    "size": 12333735,
-   "appPermissions": {}
-  },
-  {
-   "name": "IBRA STUDIO",
-   "bundleIdentifier": "com.ibrata2.ibrastudio",
-   "developerName": "IBRA PROGRAM",
-   "subtitle": "محرر فيديو مجاني بدون علامة مائية وبدون حساب وبدون إنترنت، ويضم أدوات IBMC كلها بنفس التطبيق.",
-   "localizedDescription": "محرر فيديو مجاني بدون علامة مائية وبدون حساب وبدون إنترنت، ويضم أدوات IBMC كلها بنفس التطبيق.\nويندوز · أندرويد · آيفون.\n\nشنو بيه\n\nالمحرر\n• تايم لاين بمسارات متعددة: فيديو، صور، نص، ملصقات، صوت، مؤثرات\n• قص، تقسيم، تكرار، تجميد لقطة، مغناطيس، تراجع وإعادة، اختصارات كيبورد\n• تحريك وتكبير وتدوير مباشر على المعاينة، وكي فريم للموضع والحجم والدوران والشفافية\n• نصوص بالعربي: خطوط، حدود، ظل، توهج، خلفية، وحركات دخول وخروج (منها آلة كاتبة)\n• 15 فلتر، تعديل ألوان كامل، أقنعة، قص الكادر، أنماط دمج\n• 15 انتقال و12 مؤثر (تشويش، اهتزاز، فيلم قديم، حبيبات، وميض...)\n• سرعة من 0.1x إلى 10x، مستوى صوت، دخول وخروج تدريجي، تسجيل تعليق صوتي\n• استيراد وتصدير ترجمة SRT\n• تصدير MP4 لحد 4K و60 فريم، وحفظ لقطة كصورة\n• المشاريع تنحفظ تلقائياً على الجهاز\n\nأدوات IBMC: تحويل وضغط الفيديو والصوت والصور، الكلام إلى نص، إزالة الخلفية، والباقي.",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/IBRA-STUDIO.png?v=835855257",
-   "tintColor": "E60012",
-   "screenshotURLs": [],
-   "category": "utilities",
-   "versions": [
-    {
-     "version": "1.0.9",
-     "buildVersion": "9",
-     "date": "2026-12-05",
-     "localizedDescription": "IBRA STUDIO — محرر فيديو مجاني بدون علامة مائية، ويه أدوات IBMC كلها بنفس التطبيق.\nويندوز: IBRA-STUDIO-v1.0.9.zip (ملف التنصيب ويه الترحيب وتعليمات التنصيب) · أندرويد: IBRA-STUDIO-Android.apk · آيفون (بدون توقيع): IBRA-STUDIO-iOS-unsigned.ipa\nتريد تطبيق؟ اطلبه من https://ibraprogram.netlify.app/requests",
-     "downloadURL": "https://github.com/ibrata2/IBRA-STUDIO/releases/download/v1.0.9/IBRA-STUDIO-iOS-unsigned.ipa",
-     "size": 64922948,
-     "minOSVersion": "17.0"
-    }
-   ],
-   "version": "1.0.9",
-   "versionDate": "2026-12-05",
-   "downloadURL": "https://github.com/ibrata2/IBRA-STUDIO/releases/download/v1.0.9/IBRA-STUDIO-iOS-unsigned.ipa",
-   "size": 64922948,
    "appPermissions": {}
   },
   {
