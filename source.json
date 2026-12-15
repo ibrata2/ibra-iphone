@@ -35,6 +35,62 @@
    "appPermissions": {}
   },
   {
+   "name": "IBRA Crocodile",
+   "bundleIdentifier": "com.ibraprogram.crocodile",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "تنزيل الإصدار التجريبي v0.1.0",
+   "localizedDescription": "تنزيل الإصدار التجريبي v0.1.0\n\n• ويندوز x64 — EXE\n• أندرويد ARM64 — APK تجريبي\n• آيفون — مشروع Xcode للتوقيع والبناء\n\nاللعبة\n\nنموذج لعب بمنظور علوي مباشر. تبدأ في الأهوار بوزن 18 كغم. كلما تأكل يزيد وزن التمساح ويكبر. تُفتح السيارات عند 65 كغم والشاحنات عند 160 كغم.\n\nافتح المشروع في Godot 4.7 وشغّله بـ F6 من المشهد الرئيسي أو F5 من أي مشهد. إعدادات التصدير موجودة في export_presets.cfg. التصدير يحتاج قوالب Godot المطابقة. أندرويد يحتاج Android SDK وإعدادات التوقيع للإصدار. آيفون يحتاج macOS وXcode وفريق توقيع Apple لتثبيت الإصدار على الجهاز.",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/icons/ibra-crocodile.png?v=880160392",
+   "tintColor": "E60012",
+   "screenshotURLs": [],
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.1.0",
+     "buildVersion": "1.0.0",
+     "date": "2026-12-14",
+     "localizedDescription": "Playable overhead preview. Windows x64 EXE and Android ARM64 test APK. The iOS export requires signing before device installation.",
+     "downloadURL": "https://github.com/ibrata2/ibra-crocodile/releases/download/v0.1.0/IBRA-Crocodile-iOS-unsigned.ipa",
+     "size": 25115515,
+     "minOSVersion": "15.0"
+    }
+   ],
+   "version": "0.1.0",
+   "versionDate": "2026-12-14",
+   "downloadURL": "https://github.com/ibrata2/ibra-crocodile/releases/download/v0.1.0/IBRA-Crocodile-iOS-unsigned.ipa",
+   "size": 25115515,
+   "appPermissions": {}
+  },
+  {
+   "name": "IBRA WORM",
+   "bundleIdentifier": "com.ibraprogram.ibraworm",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
+   "localizedDescription": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=861717870",
+   "tintColor": "E60012",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
+   ],
+   "category": "games",
+   "versions": [
+    {
+     "version": "1.2.2",
+     "buildVersion": "1.2.2",
+     "date": "2026-12-14",
+     "localizedDescription": "IBRA WORM — الإصدار 1.2.2\n\n• 12 خريطة بقصص ومسارات مختلفة، مع تدوير الخرائط بالرحلات اللاحقة.\n• حراس القصة يبتعدون عن الجدران ويرجعون لمساحة مفتوحة إذا اصطدموا بالحافة.\n• استدارة أسرع بطور القصة. الدودة تخفف سرعتها تلقائيًا باللفات الحادّة حتى تگدر ترجع بالممرات الضيّقة.\n• تحكم أسرع للضيف في اللعب أونلاين. أنشئ غرفة وشارك رمزها، أو انضم برمز صديقك.\n• المضيف والضيف يگدرون يرجعون لنفس الغرفة بعد الموت والجولة مستمرة.\n• طور قصة بمراحل مستمرة ومتاهات ووحوش وبوابات للّافا والفضاء، ومراحل بونص. ينحفظ التقدّم بعد كل مرحلة.\n• اهزم الوحوش واعبر البوابة حتى تفتح سكناتها. أضفنا 21 سكن مرسوم من الأعلى وأقسام متنوّعة بالمتجر.\n• وضع التلفزيون متاح داخل IBRA ARCADE.\n\nالتحميل\n\n• ويندوز: IBRA-WORM-1.2.2.zip أو IBRA-WORM-1.2.2-Setup.exe أو IBRA-WORM-1.2.2-portable.exe\n• أندرويد: IBRA-WORM-1.2.2-android.apk\n• آيفون: IBRA-WORM-1.2.2-ios-unsigned.ipa يحتاج توقيع قبل التثبيت.",
+     "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.2/IBRA-WORM-1.2.2-ios-unsigned.ipa",
+     "size": 7877882,
+     "minOSVersion": "13.0"
+    }
+   ],
+   "version": "1.2.2",
+   "versionDate": "2026-12-14",
+   "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.2/IBRA-WORM-1.2.2-ios-unsigned.ipa",
+   "size": 7877882,
+   "appPermissions": {}
+  },
+  {
    "name": "IBRATV آيفون",
    "bundleIdentifier": "com.ibrata2.ibratv.ios",
    "developerName": "IBRA PROGRAM",
@@ -117,35 +173,6 @@
    "versionDate": "2026-12-11",
    "downloadURL": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v1.1/IBRA-LASER-TAG-AR.ipa",
    "size": 655601,
-   "appPermissions": {}
-  },
-  {
-   "name": "IBRA WORM",
-   "bundleIdentifier": "com.ibraprogram.ibraworm",
-   "developerName": "IBRA PROGRAM",
-   "subtitle": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
-   "localizedDescription": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• أونلاين: غرف برمز (مثل K7QX0)، صاحب الغرفة يشغّل اللعبة والباقين ينضمون. الاتصال عن طريق خادم MQTT عام (app/js/net.js) — ما يحتاج خادم خاص\n• جماعي بنفس الجهاز: لحد 4، الشاشة تنقسم\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=861717870",
-   "tintColor": "E60012",
-   "screenshotURLs": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
-   ],
-   "category": "games",
-   "versions": [
-    {
-     "version": "1.1.0",
-     "buildVersion": "1.1.0",
-     "date": "2026-12-10",
-     "localizedDescription": "IBRA WORM — دودة إبرا 🐛\n\n🆕 الإصدار 1.1.0\n• 🎨 38 شكل جديد مرسوم، صار المجموع 54: نمر، تنين، أسد، كوبرا، تمساح، حوت، بجعة، ثور، بقرة، قرش، ديناصور، نار، ثلج، كهرباء، مجرّة، روبوت، ألماس، علم العراق، بوابة بابل، تمر العراق، الملك الذهبي، وأكلات (ركية، فراولة، كيوي، سوشي، دونات…)\n• 🛒 المتجر: الأشكال على درجات (عادي، نادر، ملحمي، أسطوري)، تشتريها بالعملات، والأسطورية تحتاج جواهر هم\n• ⭐ تطوير الشكل بالجواهر: ★ بداية أطول · ★★ هالة مضيئة · ★★★ شرارات ومغناطيس أقوى\n• 🧲 مغناطيس: يسحب الأكل والعملات من بعيد لمدة 12 ثانية\n• 🛡️ درع: يحميك مرة وحدة، إذا ضربت بدودة أو بالحافة ما تموت\n• 🪙 عملات و💎 جواهر نادرة بالساحة، والدود الكبير يوگّع عملات وجوهرة من يموت\n• 🏳️ الأعلام: اختار علمك (30 علم) ويطلع جنب اسمك وبلوحة الأقوى\n• 🌐 أونلاين: سوّي غرفة وشارك رمزها ويّه أصدقائك، أو ادخل غرفة مفتوحة من القائمة\n• 👥 جماعي بنفس الجهاز: لحد 4 لاعبين والشاشة تنقسم (كيبورد + يد تحكم)\n• 📺 نسخة التلفزيون داخل تطبيق IBRA ARCADE: الموبايلات جويستكات، لحد 4 لاعبين\n\n📥 التحميل\n\nبرمجة وتطوير إبراهيم الخزرجي · الموقع: ibraprogram.netlify.app · Telegram: t.me/ibraprogram · TikTok: @ibraprogram",
-     "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.1.0/IBRA-WORM-1.1.0-ios-unsigned.ipa",
-     "size": 7869857,
-     "minOSVersion": "13.0"
-    }
-   ],
-   "version": "1.1.0",
-   "versionDate": "2026-12-10",
-   "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.1.0/IBRA-WORM-1.1.0-ios-unsigned.ipa",
-   "size": 7869857,
    "appPermissions": {}
   },
   {
