@@ -35,12 +35,39 @@
    "appPermissions": {}
   },
   {
+   "name": "IBRA VOID",
+   "bundleIdentifier": "com.ibraprogram.ibravoid",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "لعبة مدينة ثلاثية الأبعاد للمتصفح. تنقل الثقب بين الشوارع، تبتلع الأشياء، وتكبر حتى تكدر تبلع الأبنية.",
+   "localizedDescription": "لعبة مدينة ثلاثية الأبعاد للمتصفح. تنقل الثقب بين الشوارع، تبتلع الأشياء، وتكبر حتى تكدر تبلع الأبنية.\n\nصفحة ملف اللعبة. افتحها واضغط Download raw file، بعدها افتح الملف بـ Chrome أو Edge. نسخة الملف الواحد تحمّل محرك العرض وخط القاهرة عبر الإنترنت.\n\nدراسة اللعبة\n\nالتحكم بالأسهم أو WASD، بالسحب على الموبايل، أو بالعصا اليسرى ليد التحكم. زر Escape يوقف الجولة مؤقتًا.",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-void/main/icon.png",
+   "tintColor": "E60012",
+   "screenshotURLs": [],
+   "category": "games",
+   "versions": [
+    {
+     "version": "0.2.0",
+     "buildVersion": "1",
+     "date": "2026-12-15",
+     "localizedDescription": "• Connected city with four districts and weight-based tipping and falling.\n• Windows x64: portable EXE.\n• Android: installable APK signed for testing.\n• iPhone: unsigned device IPA. Requires signing and provisioning before installation.",
+     "downloadURL": "https://github.com/ibrata2/ibra-void/releases/download/v0.2.0/IBRA-VOID-iPhone-unsigned.ipa",
+     "size": 983786,
+     "minOSVersion": "14.0"
+    }
+   ],
+   "version": "0.2.0",
+   "versionDate": "2026-12-15",
+   "downloadURL": "https://github.com/ibrata2/ibra-void/releases/download/v0.2.0/IBRA-VOID-iPhone-unsigned.ipa",
+   "size": 983786,
+   "appPermissions": {}
+  },
+  {
    "name": "IBRA Crocodile",
    "bundleIdentifier": "com.ibraprogram.crocodile",
    "developerName": "IBRA PROGRAM",
    "subtitle": "تنزيل الإصدار التجريبي v0.1.0",
    "localizedDescription": "تنزيل الإصدار التجريبي v0.1.0\n\n• ويندوز x64 — EXE\n• أندرويد ARM64 — APK تجريبي\n• آيفون — مشروع Xcode للتوقيع والبناء\n\nاللعبة\n\nنموذج لعب بمنظور علوي مباشر. تبدأ في الأهوار بوزن 18 كغم. كلما تأكل يزيد وزن التمساح ويكبر. تُفتح السيارات عند 65 كغم والشاحنات عند 160 كغم.\n\nافتح المشروع في Godot 4.7 وشغّله بـ F6 من المشهد الرئيسي أو F5 من أي مشهد. إعدادات التصدير موجودة في export_presets.cfg. التصدير يحتاج قوالب Godot المطابقة. أندرويد يحتاج Android SDK وإعدادات التوقيع للإصدار. آيفون يحتاج macOS وXcode وفريق توقيع Apple لتثبيت الإصدار على الجهاز.",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-iphone/catalog/icons/ibra-crocodile.png?v=880160392",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-crocodile.webp?v=880109822",
    "tintColor": "E60012",
    "screenshotURLs": [],
    "category": "utilities",
@@ -67,7 +94,7 @@
    "developerName": "IBRA PROGRAM",
    "subtitle": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
    "localizedDescription": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=861717870",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=878896866",
    "tintColor": "E60012",
    "screenshotURLs": [
     "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
