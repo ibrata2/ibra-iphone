@@ -40,7 +40,7 @@
    "developerName": "IBRA PROGRAM",
    "subtitle": "لعبة مدينة ثلاثية الأبعاد للمتصفح. تنقل الثقب بين الشوارع، تبتلع الأشياء، وتكبر حتى تكدر تبلع الأبنية.",
    "localizedDescription": "لعبة مدينة ثلاثية الأبعاد للمتصفح. تنقل الثقب بين الشوارع، تبتلع الأشياء، وتكبر حتى تكدر تبلع الأبنية.\n\nصفحة ملف اللعبة. افتحها واضغط Download raw file، بعدها افتح الملف بـ Chrome أو Edge. نسخة الملف الواحد تحمّل محرك العرض وخط القاهرة عبر الإنترنت.\n\nدراسة اللعبة\n\nالتحكم بالأسهم أو WASD، بالسحب على الموبايل، أو بالعصا اليسرى ليد التحكم. زر Escape يوقف الجولة مؤقتًا.",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-void/main/icon.png",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-void.png?v=884862780",
    "tintColor": "E60012",
    "screenshotURLs": [],
    "category": "games",
