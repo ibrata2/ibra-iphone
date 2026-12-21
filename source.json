@@ -35,6 +35,42 @@
    "appPermissions": {}
   },
   {
+   "name": "Ibra MC",
+   "bundleIdentifier": "com.ibrata2.ibmc",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
+   "localizedDescription": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/icon.png",
+   "tintColor": "E60012",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-bleep.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-compress.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-edit.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-frame.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-metadata.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-qr.png",
+    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-welcome1.png"
+   ],
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "2.0.76",
+     "buildVersion": "76",
+     "date": "2026-12-20",
+     "localizedDescription": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.76.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa\nMicrosoft Store: Ibra-MC-2.0.76-MicrosoftStore-Assets.zip (مستلزمات النشر) وملف Ibra-MC-2.0.76-MicrosoftStore.msix عند توفر هوية Partner Center — نسخة المتجر تتحدّث من Microsoft Store فقط.",
+     "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.76/IBMC-iOS-unsigned.ipa",
+     "size": 64388408,
+     "minOSVersion": "17.0"
+    }
+   ],
+   "version": "2.0.76",
+   "versionDate": "2026-12-20",
+   "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.76/IBMC-iOS-unsigned.ipa",
+   "size": 64388408,
+   "appPermissions": {}
+  },
+  {
    "name": "IBRA DM",
    "bundleIdentifier": "com.ibrata2.ibradm",
    "developerName": "IBRA PROGRAM",
@@ -146,42 +182,6 @@
    "versionDate": "2026-12-19",
    "downloadURL": "https://github.com/ibrata2/ibra-booking/releases/download/v1.1.9/IBRA-BOOKING-1.1.9-ios-unsigned.ipa",
    "size": 15056563,
-   "appPermissions": {}
-  },
-  {
-   "name": "Ibra MC",
-   "bundleIdentifier": "com.ibrata2.ibmc",
-   "developerName": "IBRA PROGRAM",
-   "subtitle": "Ibra MC — Ibrahim Multimedia Converter: محوّل الفيديو والصوت والصور وPDF الشامل",
-   "localizedDescription": "IB إبراهيم · M ملتيميديا · C محوّل\n\nمحوّل الملتيميديا الشامل: حوّل واضغط وعدّل الفيديو والصوت والصور وملفات PDF على جهازك بضغطة.\n\nIbra MC برنامج واحد يجمع كل أدوات الملتيميديا اللي تحتاجها يومياً. تحوّل الفيديو والصوت والصور وملفات PDF لأي صيغة، تضغطها، تعدّلها، وتجهّزها للسوشيال ميديا — وكل الشغل يصير على جهازك بدون رفع ملفاتك لأي موقع وبدون حساب.\n\nعلى الويندوز تفتح البرنامج وتسحب الملفات عليه، أو تضيفها بالأزرار، أو كليك يمين على أي ملف ← Ibra MC. وعلى الموبايل تختار الملفات من الصور أو الملفات، أو تشاركها للتطبيق من أي مكان.\n\nشنو تگدر تسوي بيه\n\n• تحويل الفيديو لـ MP4 وMKV وMOV وAVI وWebM وGIF، واستخراج الصوت منه بكل الصيغ\n• ضغط الفيديو والصور والصوت، وحجم مناسب للواتساب\n• تحويل الكلام إلى نص (TXT) وترجمة بالتوقيت (SRT)، وطباعة الترجمة على الفيديو\n• فصل صوت المغني عن الموسيقى (كاريوكي)، وتبديل الآلات الموسيقية\n• علامة مائية بلوگوك، ومقاسات ستوري وبوست، وصورة قبل وبعد\n• إزالة خلفية الصور وتكبيرها بالذكاء الاصطناعي\n• دمج وتقسيم وترتيب ملفات PDF وتحويلها لصور ونص\n• فحص وإزالة معلومات الذكاء الاصطناعي المخفية بالصور والفيديو والصوت\n• تحميل الفيديو من رابط\n• ثلاث ستايلات: زجاجي (الافتراضي)، عادي، ليلي — وواجهة عربي وإنگليزي\n• تحديث تلقائي من داخل البرنامج",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/icon.png",
-   "tintColor": "E60012",
-   "screenshotURLs": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-annotate.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-bleep.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-compress.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-edit.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-frame.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-metadata.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-qr.png",
-    "https://raw.githubusercontent.com/ibrata2/ibra-mc/main/docs/media/screens/ar-welcome1.png"
-   ],
-   "category": "utilities",
-   "versions": [
-    {
-     "version": "2.0.75",
-     "buildVersion": "75",
-     "date": "2026-12-17",
-     "localizedDescription": "Ibra MC — Ibrahim Multimedia Converter — نسخة مطوّرة من أدوات (GPL v3).\nويندوز: Ibra-MC-2.0.75.zip (المفضّل للتنزيل والنشر) أو IBMC-Setup-x64.exe · أندرويد: IBMC-Android.apk · آيفون (بدون توقيع): IBMC-iOS-unsigned.ipa\nMicrosoft Store: Ibra-MC-2.0.75-MicrosoftStore-Assets.zip (مستلزمات النشر) وملف Ibra-MC-2.0.75-MicrosoftStore.msix عند توفر هوية Partner Center — نسخة المتجر تتحدّث من Microsoft Store فقط.",
-     "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.75/IBMC-iOS-unsigned.ipa",
-     "size": 64388408,
-     "minOSVersion": "17.0"
-    }
-   ],
-   "version": "2.0.75",
-   "versionDate": "2026-12-17",
-   "downloadURL": "https://github.com/ibrata2/ibra-mc/releases/download/v2.0.75/IBMC-iOS-unsigned.ipa",
-   "size": 64388408,
    "appPermissions": {}
   },
   {
