@@ -35,12 +35,41 @@
    "appPermissions": {}
   },
   {
+   "name": "حية ابرا",
+   "bundleIdentifier": "com.ibraprogram.ibraworm",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "لعبة حية ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
+   "localizedDescription": "لعبة حية ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=942947749",
+   "tintColor": "E60012",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
+   ],
+   "category": "games",
+   "versions": [
+    {
+     "version": "1.2.3",
+     "buildVersion": "1.2.3",
+     "date": "2026-12-25",
+     "localizedDescription": "حية ابرا — الإصدار 1.2.3\n\n• اللعبة صار اسمها حية ابرا بدل «دودة إبرا»: بالشاشة الرئيسية، وصفحة «حول اللعبة»، وأيقونة الموبايل، واختصار سطح المكتب بالويندوز.\n• تقدّمك وسكناتك ونقاطك محفوظة مثل ما هي، والتحديث ينزل فوگ النسخة القديمة بدون ما تمسحها.\n\nالتحميل\n\n• ويندوز: IBRA-WORM-1.2.3.zip أو IBRA-WORM-1.2.3-Setup.exe أو IBRA-WORM-1.2.3-portable.exe\n• أندرويد: IBRA-WORM-1.2.3-android.apk\n• آيفون: IBRA-WORM-1.2.3-ios-unsigned.ipa يحتاج توقيع قبل التثبيت.\n\nبرمجة وتطوير ابراهيم الخزرجي — ibraprogram.netlify.app · t.me/ibraprogram · TikTok: ibraprogram",
+     "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.3/IBRA-WORM-1.2.3-ios-unsigned.ipa",
+     "size": 7877881,
+     "minOSVersion": "13.0"
+    }
+   ],
+   "version": "1.2.3",
+   "versionDate": "2026-12-25",
+   "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.3/IBRA-WORM-1.2.3-ios-unsigned.ipa",
+   "size": 7877881,
+   "appPermissions": {}
+  },
+  {
    "name": "ليزر IBRA",
    "bundleIdentifier": "com.ibraprogram.lasertag",
    "developerName": "IBRA PROGRAM",
    "subtitle": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم",
    "localizedDescription": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=866724853",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=941759107",
    "tintColor": "E60012",
    "screenshotURLs": [
     "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
@@ -265,35 +294,6 @@
    "versionDate": "2026-12-14",
    "downloadURL": "https://github.com/ibrata2/ibra-crocodile/releases/download/v0.1.0/IBRA-Crocodile-iOS-unsigned.ipa",
    "size": 25115515,
-   "appPermissions": {}
-  },
-  {
-   "name": "IBRA WORM",
-   "bundleIdentifier": "com.ibraprogram.ibraworm",
-   "developerName": "IBRA PROGRAM",
-   "subtitle": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون",
-   "localizedDescription": "لعبة دودة ستايل io — كُل، اكبر، وحاصر الكل! · ويندوز · أندرويد · آيفون\n\n🎮 فكرة اللعبة\n• دودتك تمشي ورا الماوس/إصبعك، تاكل النقاط الملوّنة وتكبر.\n• التسريع ⚡ يخليك أسرع بس تخسر شوية من طولك (تنزل نقاط وراك).\n• إذا راسك ضرب بجسم دودة ثانية — تموت وتتحول أكل. وإذا راسهم ضرب بجسمك — يصيرون أكل إلك.\n• لفّ حول المنافسين وحاصرهم، أو اقطع طريقهم بالتسريع.\n• حافة الساحة الحمرة = موت.\n• النقاط: كل جولة تربح (أكبر طول ÷ 10) + 20 لكل قتل. النقاط تفتح أشكال جديدة.\n\n🎨 الأشكال (54)\n• 38 شكل مرسوم (راس + جسم + ذيل) بـ app/skins/ — صورها الأصلية وطريقة قصها بـ art/\n• 16 نقش مرسوم بالكود بـ app/js/skins.js\n• الدرجات: عادي · نادر · ملحمي · أسطوري (الأسطوري يحتاج جواهر هم). التطوير بالجواهر لحد ★★★\n\n🧲 الأغراض\n\n🌐 الأوضاع\n• فردي ضد الدود المنافس\n• طور القصة: مراحل مستمرة بين متاهات وبوابات لافا وفضاء وبونص. كُل العدد المطلوب واهزم الوحوش حتى تفتح البوابة. سكنات الوحوش اللي تهزمها تنفتح عند عبور البوابة. تقدمك ينحفظ بعد كل مرحلة.\n• أونلاين: اضغط «لعب أونلاين» ثم «سوّي غرفة». اضغط رمز الغرفة أعلى اللعبة حتى تنسخه وترسله. صديقك يفتح «لعب أونلاين» ويكتب الرمز ويضغط «دخول». الاتصال يمر عبر خادم MQTT عام. إذا مت، اضغط «ارجع لنفس الغرفة» حتى ترجع بدودة جديدة والجولة مستمرة.\n• التلفزيون: داخل IBRA ARCADE (index.html?arcade=1)، الموبايلات جويستكات\n\n⌨️ التحكم\n\n📱 المنصات",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-worm.png?v=878896866",
-   "tintColor": "E60012",
-   "screenshotURLs": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-worm/main/build/icon.png"
-   ],
-   "category": "games",
-   "versions": [
-    {
-     "version": "1.2.2",
-     "buildVersion": "1.2.2",
-     "date": "2026-12-14",
-     "localizedDescription": "IBRA WORM — الإصدار 1.2.2\n\n• 12 خريطة بقصص ومسارات مختلفة، مع تدوير الخرائط بالرحلات اللاحقة.\n• حراس القصة يبتعدون عن الجدران ويرجعون لمساحة مفتوحة إذا اصطدموا بالحافة.\n• استدارة أسرع بطور القصة. الدودة تخفف سرعتها تلقائيًا باللفات الحادّة حتى تگدر ترجع بالممرات الضيّقة.\n• تحكم أسرع للضيف في اللعب أونلاين. أنشئ غرفة وشارك رمزها، أو انضم برمز صديقك.\n• المضيف والضيف يگدرون يرجعون لنفس الغرفة بعد الموت والجولة مستمرة.\n• طور قصة بمراحل مستمرة ومتاهات ووحوش وبوابات للّافا والفضاء، ومراحل بونص. ينحفظ التقدّم بعد كل مرحلة.\n• اهزم الوحوش واعبر البوابة حتى تفتح سكناتها. أضفنا 21 سكن مرسوم من الأعلى وأقسام متنوّعة بالمتجر.\n• وضع التلفزيون متاح داخل IBRA ARCADE.\n\nالتحميل\n\n• ويندوز: IBRA-WORM-1.2.2.zip أو IBRA-WORM-1.2.2-Setup.exe أو IBRA-WORM-1.2.2-portable.exe\n• أندرويد: IBRA-WORM-1.2.2-android.apk\n• آيفون: IBRA-WORM-1.2.2-ios-unsigned.ipa يحتاج توقيع قبل التثبيت.",
-     "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.2/IBRA-WORM-1.2.2-ios-unsigned.ipa",
-     "size": 7877882,
-     "minOSVersion": "13.0"
-    }
-   ],
-   "version": "1.2.2",
-   "versionDate": "2026-12-14",
-   "downloadURL": "https://github.com/ibrata2/ibra-worm/releases/download/v1.2.2/IBRA-WORM-1.2.2-ios-unsigned.ipa",
-   "size": 7877882,
    "appPermissions": {}
   },
   {
