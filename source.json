@@ -35,6 +35,35 @@
    "appPermissions": {}
   },
   {
+   "name": "ليزر IBRA",
+   "bundleIdentifier": "com.ibraprogram.lasertag",
+   "developerName": "IBRA PROGRAM",
+   "subtitle": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم",
+   "localizedDescription": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
+   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=866724853",
+   "tintColor": "E60012",
+   "screenshotURLs": [
+    "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
+   ],
+   "category": "games",
+   "versions": [
+    {
+     "version": "2.0",
+     "buildVersion": "3",
+     "date": "2026-12-25",
+     "localizedDescription": "ليزر IBRA 2.0 — حرب الليزر بالواقع المعزز 🔫✨\n\nالجديد: لعب فردي ضد روبوتات، أونلاين لحد 16 لاعب، مود فريقين، 9 أسلحة من كل حقبة (نفس الضرر)، السلاح يبين بيدك، أسلحة وذخيرة على الأرض، ومتجر بالحايط.\n\n• IBRA-LASER-TAG-AR.apk — أندرويد (جهاز يدعم ARCore / خدمات Google Play للواقع المعزز)\n• IBRA-LASER-TAG-AR.ipa — آيفون iOS 15+ (غير موقّع — وقّعه بشهادتك)\n\nطريقة اللعب\n1. لعب فردي ضد الروبوتات — أو واحد يضغط إنشاء غرفة أونلاين ← يطلع كود 4 أرقام، والبقية يكتبون الكود ← انضمام\n2. كل لاعب يثبت نفس المكان: يمسح العلامة المطبوعة (ملف print/IBRA_Marker_A4.pdf بحجم حقيقي 20 سم) أو تحديد يدوي لنفس النقطة على الأرض + السهم باتجاه الباب\n3. المضيف يضغط ابدأ الجولة — 3 دقائق، والفائز صاحب أكثر إقصاءات 🏆\n\nيحتاج إنترنت (واي فاي أو بيانات). برمجة وتطوير ابراهيم الخزرجي",
+     "downloadURL": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v2.0/IBRA-LASER-TAG-AR.ipa",
+     "size": 711499,
+     "minOSVersion": "15.0"
+    }
+   ],
+   "version": "2.0",
+   "versionDate": "2026-12-25",
+   "downloadURL": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v2.0/IBRA-LASER-TAG-AR.ipa",
+   "size": 711499,
+   "appPermissions": {}
+  },
+  {
    "name": "Ibra MC",
    "bundleIdentifier": "com.ibrata2.ibmc",
    "developerName": "IBRA PROGRAM",
@@ -321,35 +350,6 @@
    "versionDate": "2026-12-12",
    "downloadURL": "https://github.com/ibrata2/IBRA-STUDIO/releases/download/v1.0.10/IBRA-STUDIO-iOS-unsigned.ipa",
    "size": 66055094,
-   "appPermissions": {}
-  },
-  {
-   "name": "ليزر IBRA",
-   "bundleIdentifier": "com.ibraprogram.lasertag",
-   "developerName": "IBRA PROGRAM",
-   "subtitle": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم",
-   "localizedDescription": "لعبة حرب ليزر جماعية بالواقع المعزز للموبايل (Android + iPhone). كل لاعب يشوف أصدقاءه كروبوتات كرتونية ملونة بنفس مكانهم الحقيقي، ويرمي ليزر من منتصف الكاميرا.",
-   "iconURL": "https://raw.githubusercontent.com/ibrata2/ibra-android/catalog/icons/ibra-laser-tag-ar.png?v=866724853",
-   "tintColor": "E60012",
-   "screenshotURLs": [
-    "https://raw.githubusercontent.com/ibrata2/ibra-laser-tag-ar/main/art/screenshot.png"
-   ],
-   "category": "games",
-   "versions": [
-    {
-     "version": "1.1",
-     "buildVersion": "2",
-     "date": "2026-12-11",
-     "localizedDescription": "ليزر IBRA — حرب الليزر بالواقع المعزز 🔫✨\n• IBRA-LASER-TAG-AR.apk — أندرويد (جهاز يدعم ARCore / خدمات Google Play للواقع المعزز)\n• IBRA-LASER-TAG-AR.ipa — آيفون iOS 15+ (غير موقّع — وقّعه بشهادتك)\n\nطريقة اللعب\n1. واحد يضغط إنشاء غرفة جديدة ← يطلع كود 4 أرقام، والبقية يكتبون الكود ← انضمام\n2. كل لاعب يثبت نفس المكان: يمسح العلامة المطبوعة (ملف print/IBRA_Marker_A4.pdf بحجم حقيقي 20 سم) أو تحديد يدوي لنفس النقطة على الأرض + السهم باتجاه الباب\n3. المضيف يضغط ابدأ الجولة — 3 دقائق، والفائز صاحب أكثر إقصاءات 🏆\n\nيحتاج إنترنت (واي فاي أو بيانات). برمجة وتطوير ابراهيم الخزرجي",
-     "downloadURL": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v1.1/IBRA-LASER-TAG-AR.ipa",
-     "size": 655601,
-     "minOSVersion": "15.0"
-    }
-   ],
-   "version": "1.1",
-   "versionDate": "2026-12-11",
-   "downloadURL": "https://github.com/ibrata2/ibra-laser-tag-ar/releases/download/v1.1/IBRA-LASER-TAG-AR.ipa",
-   "size": 655601,
    "appPermissions": {}
   },
   {
